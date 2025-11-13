@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Przykłady matematyczne z kluczami</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <!-- Экран выбора класса -->
+  <div id="classSelect" class="card">
+    <h2>Wybierz klasę</h2>
+    <p>Wybierz klasę od 1 do 5, aby rozpocząć.</p>
+    <div class="select-row">
+      <select id="classDropdown" aria-label="Wybierz klasę">
+        <option value="1">Klasa 1</option>
+        <option value="2">Klasa 2</option>
+        <option value="3">Klasa 3</option>
+        <option value="4">Klasa 4</option>
+        <option value="5">Klasa 5</option>
+      </select>
+      <button id="startBtn">Rozpocznij</button>
+    </div>
+    <p class="note">Po wybraniu klasy pojawi się losowy przykład z odpowiedniego pliku.</p>
+  </div>
+
+  <!-- Игровая белая колонка -->
+  <div id="gameCard" class="card hidden">
+    <h1>Rozwiąż przykład</h1>
+    <div id="game">
+      <p id="problem">Ładowanie przykładów...</p>
+
+      <div class="input-row">
+        <input type="text" id="answer" autocomplete="off" placeholder="Wpisz odpowiedź" />
+        <button id="submitBtn">Sprawdź</button>
+      </div>
+
+      <p id="msg"></p>
+      <p id="attemptsLeft"></p>
+      <p id="key" aria-live="polite"></p>
+
+      <div class="controls">
+        <button id="newProblemBtn" class="secondary">Nowy przykład</button>
+        <button id="backBtn" class="secondary">Wybierz klasę</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@fingerprintjs/fingerprintjs@4/dist/fp.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
